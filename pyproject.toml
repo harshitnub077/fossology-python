@@ -48,7 +48,7 @@ foss_cli = "fossology.foss_cli:main"
 exclude = ["tests/"]
 
 [tool.pytest.ini_options]
-addopts = "--doctest-glob='*.rst' --doctest-modules"
+addopts = "-rfxX --doctest-glob='*.rst' --doctest-modules"
 
 [tool.semantic_release]
 build = true
